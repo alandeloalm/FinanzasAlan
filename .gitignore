@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+
+# Angular build outputs
+dist/
+.angular/
+out-tsc/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Angular cache
+.cache/
+
+# Temporary files
+tmp/
+temp/
+
+# Compiled output
+*.tsbuildinfo
+
+# Package lock files (opcional, normalmente SÍ se suben)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Firebase
+.firebase/
+
+# Docker
+.dockerignore
+
+# Testing
+karma.conf.js.bak
+
+# Misc
+*.bak
+*.tmp
